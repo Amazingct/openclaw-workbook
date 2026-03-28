@@ -1,0 +1,58 @@
+Chapter 0:
+ - Recap of day 1 and day 2
+ - CurateLearn Platform:
+     - The class organization space
+     - Library
+     - Certificate Generation
+     - Mobile App
+     - Other stuffs you can do with the app
+
+Chapter 1: 
+ - What is OpenClaw
+ - Why OpenClaw (OpenClaw vs ChatGPT)
+   - grows with you (remember things and get better overtime)
+   - highly personalised
+   - conversation history is hosted locally
+   - can connect to local models
+ - What you must know (New, Security issues, takes a while to really set it up, its not cheap)
+   - hackers
+   - limit personal info  and sensitive info
+ - How to install it
+    - Best Option: An old new PC like a mac
+    - VPS: Hostinger, DigitalOcean ETC
+
+    Installing and dependencies
+    - Cursor Pro Sub - how to get token
+    - Telegarm Setup
+    - First Encouter: Given it a 
+    Optional
+    - set up email
+      - cheap domain from namecheap
+      - cloudfare DNS
+      - https://resend.com/ for email: simply get api key (can only send email)
+      - zapier mcp - https://mcp.zapier.com/
+    - Cronjobs
+    
+
+Chapter 2 (OpenClaw Real Use Cases):
+ - General Use Case
+   - Daily brefing via email or telegram (Cronjob) - see data/cronjob skill.md
+
+ - Marketing Use Case
+   - 
+ - Content Use Case
+ - Developer Use Case
+
+
+ Chapter 3:
+  - staying safe (prompt injection etc)
+  - final take away
+
+
+
+ Use Case Libary
+ -  https://www.youtube.com/watch?v=fd4k16REDOU
+  - https://www.youtube.com/watch?v=M-3w1wEv0M0&t=6s
+
+
+
